@@ -150,3 +150,4 @@ subset que necesita.
 Si más adelante hace falta interactividad, añadir islands con `client:visible` para no
 romper esta línea base.
 # CopyCoin
+# CopyCoin
